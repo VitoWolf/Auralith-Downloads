@@ -1,0 +1,10 @@
+name: Suggerisci una funzione
+description: Proponi un miglioramento
+title: "[Idea] "
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Quale miglioramento vorresti?
+    validations:
+      required: true

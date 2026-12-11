@@ -1,0 +1,26 @@
+name: Segnala un bug
+description: Aiutaci a migliorare Auralith
+title: "[Bug] "
+body:
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Piattaforma
+      options:
+        - Windows
+        - Android
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Versione Auralith e sistema operativo
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Cosa succede e come riprodurlo?
+      description: Rimuovi dati personali, credenziali e token da ogni log.
+    validations:
+      required: true
